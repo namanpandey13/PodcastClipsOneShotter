@@ -1,0 +1,26 @@
+Read START_HERE.md and run the setup wizard.
+
+Operate in DRY_RUN mode first.
+
+Before running any script, inspect:
+- START_HERE.md
+- AGENTS.md
+- CLAUDE.md
+- .agents/skills/podcast-edit-pipeline/SKILL.md
+- config/pipeline.config.json
+- package.json
+- scripts/
+- src/
+- data/inbox/
+- data/output/
+
+Give me a readiness report:
+- prerequisites installed or missing
+- npm dependencies installed or missing
+- input footage found or missing
+- config values that matter
+- exact command you recommend next
+- risks or manual decisions before rendering
+
+Do not install dependencies, render clips, write cron, archive footage, delete files, or publish/upload anything until I approve the next step.
+

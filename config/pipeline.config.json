@@ -1,0 +1,71 @@
+{
+  "whisper": {
+    "model": "small",
+    "language": "English",
+    "task": "transcribe"
+  },
+  "clips": {
+    "max_clips": 5,
+    "min_seconds": 24,
+    "target_seconds": 45,
+    "max_seconds": 75,
+    "padding_before_seconds": 0.35,
+    "padding_after_seconds": 0.55,
+    "minimum_score": 10,
+    "hook_keywords": [
+      "mistake",
+      "lesson",
+      "secret",
+      "framework",
+      "why",
+      "how",
+      "before",
+      "after",
+      "never",
+      "always",
+      "biggest",
+      "changed",
+      "built",
+      "automated",
+      "pipeline",
+      "creator",
+      "momentum"
+    ],
+    "skip_phrases": [
+      "welcome back",
+      "like and subscribe",
+      "sponsor",
+      "ad break"
+    ]
+  },
+  "render": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "codec": "h264",
+    "crf": 20,
+    "caption_max_words": 9,
+    "caption_bottom_percent": 14,
+    "font_family": "Inter, Arial, sans-serif",
+    "brand_name": "Podcast Edit Pipeline",
+    "brand_accent": "#ff7a59",
+    "caption_text_color": "#ffffff",
+    "caption_highlight_color": "#ffdf6e",
+    "caption_shadow": "0 4px 18px rgba(0,0,0,0.75)"
+  },
+  "paths": {
+    "inbox_dir": "data/inbox",
+    "work_dir": "data/work",
+    "output_dir": "data/output",
+    "archive_dir": "data/archive",
+    "manifest_dir": "manifests",
+    "public_runs_dir": "public/runs",
+    "logs_dir": "logs"
+  },
+  "cron": {
+    "hour": 9,
+    "minute": 0,
+    "log_file": "logs/cron.log"
+  }
+}
+

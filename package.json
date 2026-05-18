@@ -1,0 +1,27 @@
+{
+  "name": "podcast-edit-pipeline-wizard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local-first podcast clipping pipeline with Whisper, ffmpeg, and Remotion.",
+  "scripts": {
+    "check": "./scripts/check-prereqs.sh",
+    "pipeline": "./scripts/run-pipeline.sh",
+    "typecheck": "tsc --noEmit",
+    "studio": "remotion studio src/index.tsx",
+    "render": "remotion render src/index.tsx CaptionedClip"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.336",
+    "@remotion/captions": "4.0.336",
+    "@remotion/media-utils": "4.0.336",
+    "remotion": "4.0.336",
+    "react": "19.0.0",
+    "react-dom": "19.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.0.0",
+    "@types/react-dom": "19.0.0",
+    "typescript": "5.8.3"
+  }
+}
+

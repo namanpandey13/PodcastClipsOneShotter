@@ -1,0 +1,25 @@
+{
+  "show_name": "Your Show Name",
+  "host_name": "Your Name",
+  "brand_line": "Raw episode in. Publish package out.",
+  "website_url": "",
+  "default_clip_title_prefix": "",
+  "caption_style_notes": "High-contrast lower-third captions for vertical social clips.",
+  "voice_notes": [
+    "Keep clips tight.",
+    "Prefer moments with a clear before/after or strong claim.",
+    "Avoid inside-baseball intros unless they create context quickly."
+  ],
+  "publishing_targets": [
+    "LinkedIn",
+    "TikTok",
+    "Instagram Reels",
+    "YouTube Shorts"
+  ],
+  "do_not_include": [
+    "Private client names",
+    "Unreleased product details",
+    "Off-record comments"
+  ]
+}
+
